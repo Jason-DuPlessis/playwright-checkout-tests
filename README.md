@@ -7,6 +7,8 @@ and the Page Object Model.
 
 **[View the latest test report](https://jason-duplessis.github.io/playwright-checkout-tests/)**
 
+![Test report](docs/report.png)
+
 ## What it tests
 - Login with a valid account
 - Finding products and adding items to the cart
