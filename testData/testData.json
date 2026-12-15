@@ -1,0 +1,42 @@
+{ 
+    
+
+"user": [ 
+{    
+"userName" : "mytestdemomail@proton.me",
+"passWord" : "1amatestpassworD",
+"cardNumber" : "4542 9999 9292 111",
+ "cvv" :        "777",
+ "nameOnCard" : "Mr Jake",
+ "coupon": "rahulshettyacademy"
+
+},
+{
+    "userName": "testuser01@example.com",
+    "passWord": "Password123!",
+    "cardNumber": "4111 1111 1111 1111",
+    "cvv": "123",
+    "nameOnCard": "joe Tester",
+    "coupon": "TEST10"
+},
+{
+    "userName": "testuser02@example.com",
+    "passWord": "Password123!",
+    "cardNumber": "4111 1111 5555 1111",
+    "cvv": "432",
+    "nameOnCard": "Jane Tester",
+    "coupon": "TEST11"
+}
+
+]
+
+}
+
+
+
+
+
+
+
+
+
